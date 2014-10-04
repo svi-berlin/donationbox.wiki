@@ -1,0 +1,12 @@
+Welcome to the donationbox wiki!
+
+This project has been inspired by this advice box: [Penny-for-your-thoughts](http://blog.notdot.net/2012/09/Penny-for-your-thoughts)
+
+The code i written in python and can be downloaded here:
+https://github.com/arachnid/advisor/
+
+My first goal was to build something similiar to Nick's box. The difference is: my box has less features. No buttons and no lcd display. Just insert coins and wait for the print. 
+
+My next step was adding a new feature: the camera. While you wait for your printout the webcam is taking a picture which is printed together with the text.
+
+Next step ... maybe upload the picture somewhere to make it public?!
