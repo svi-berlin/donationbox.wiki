@@ -10,3 +10,9 @@ My first goal was to build something similiar to Nick's box. The difference is: 
 My next step was adding a new feature: the camera. While you wait for your printout the webcam is taking a picture which is printed together with the text.
 
 Next step ... maybe upload the picture somewhere to make it public?!
+
+![Donationbox](http://svi.t3tg.de/fileadmin/git/image.jpeg)
+
+![Wiring](http://svi.t3tg.de/fileadmin/git/image_1.jpeg)
+
+![Printout](http://svi.t3tg.de/fileadmin/git/image_2.jpeg)
