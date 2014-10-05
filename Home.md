@@ -16,3 +16,8 @@ Next step ... maybe upload the picture somewhere to make it public?!
 ![Wiring](http://svi.t3tg.de/fileadmin/git/image_1.jpeg)
 
 ![Printout](http://svi.t3tg.de/fileadmin/git/image_2.jpeg)
+
+raspberrypi as webserver
+
+Howto give your raspberry a static IP:
+https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address
