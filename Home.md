@@ -19,5 +19,8 @@ Next step ... maybe upload the picture somewhere to make it public?!
 
 raspberrypi as webserver
 
+Howto setup noip:
+http://raspberrypihelp.net/tutorials/29-raspberry-pi-no-ip-tutorial
+
 Howto give your raspberry a static IP:
 https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address
