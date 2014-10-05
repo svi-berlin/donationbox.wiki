@@ -30,3 +30,5 @@ http://flask.pocoo.org/
 
 The final Webserver:
 http://svipi.noip.me:5000/
+
+Finally the Webserver is online and all donations and Fortune messages can be seen not only in the printout but also on the Website.
