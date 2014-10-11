@@ -4,7 +4,7 @@ Please also check the online Version on: [t3tg.de](http://www.t3tg.de)
 
 This project has been inspired by this advice box: [Penny-for-your-thoughts](http://blog.notdot.net/2012/09/Penny-for-your-thoughts)
 
-The code i written in python and can be downloaded here:
+The code is written in python and can be downloaded here:
 https://github.com/arachnid/advisor/
 
 My first goal was to build something similiar to Nick's box. The difference is: my box has less features. No buttons and no lcd display. Just insert coins and wait for the print. 
